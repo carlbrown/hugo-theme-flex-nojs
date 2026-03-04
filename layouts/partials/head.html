@@ -101,9 +101,6 @@
 	<link rel="stylesheet" href="{{ "/fonts/font-awesome/css/fontawesome.min.css" }}">
 	<link rel="stylesheet" href="{{ "/fonts/font-awesome/css/brands.min.css" }}">
 	<link rel="stylesheet" href="{{ "/fonts/font-awesome/css/solid.min.css" }}">
-	<!-- Styles -->
-	{{ $css := resources.Get "/scss/main.scss" | resources.ToCSS }}
-	{{ $styles := $css | resources.Minify }}
-	<link rel="stylesheet" href="{{ $styles.Permalink }}">
+	<link rel="stylesheet" href="{{ "/css/main.min.css" }}">
     {{- partial "override_head_additions.html" . -}}
 </head>
